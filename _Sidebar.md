@@ -1,0 +1,5 @@
+* [Home](../wiki)
+* [Installation](Installation)
+* [Configuration](Configuration)
+* [Features](Features)
+* [Frequently asked questions (FAQ)](FAQ)
