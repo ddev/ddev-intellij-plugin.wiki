@@ -26,6 +26,14 @@ The schema of the DDEV `config.yaml` is automatically detected by your IDE. You 
 
 # Auto Configured PHP Remote Interpreter
 
+The DDEV container and its PHP Version is auto discovered and configured as PHP remote interpreter. This will allow you to run and debug tests from your IDE in the DDEV container with zero configuration.
+
+## Prerequisites
+
+* IDE with PHP language support (PHPStorm)
+* Enabled `org.jetbrains.plugins.phpstorm-remote-interpreter` plugin
+* Enabled `org.jetbrains.plugins.phpstorm-docker` plugin
+* Enabled `Docker` plugin
 
 # Auto Configured Data Source
 
