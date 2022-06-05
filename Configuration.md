@@ -1,3 +1,9 @@
+## Requirements
+
+To use the DDEV Integration Plugin, please make sure that Docker is running.
+
+## Plugin Settings
+
 The DDEV Integration plugin provides several configuration options. These are located in the IDE settings under `Settings > Tools > DDEV Integration`.
 
 The path to your DDEV binary is auto detected but can be modified in the settings. 
