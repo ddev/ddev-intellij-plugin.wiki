@@ -15,7 +15,7 @@ The path to your DDEV binary is auto detected but can be modified in the setting
 
 ### Docker Compose V2
 
-To use the auto configured PHP remote interpreter please activate the feature  `Use Compose V2` in your IDE settings under `Settings > Build, Execution, Deployment > Docker > Tools`.
+To use the auto configured PHP remote interpreter, please activate the feature  `Use Compose V2` in your IDE settings under `Settings > Build, Execution, Deployment > Docker > Tools`.
 
 <img width="1180" alt="Bildschirmfoto 2022-06-05 um 08 37 46" src="https://user-images.githubusercontent.com/14262622/172039103-0cce1b85-b98e-4071-ba77-a5828c616af4.png">
 
