@@ -1,6 +1,9 @@
 The DDEV Integration plugin provides several configuration options. These are located in the IDE settings under `Settings > Tools > DDEV Integration`.
 
-<img width="1440" alt="CleanShot 2022-04-22 at 20 19 12@2x" src="https://user-images.githubusercontent.com/14262622/164772153-4e2e847f-b158-4f3c-b5da-b28a56c77d4f.png">
+The path to your DDEV binary is auto detected but can be modified in the settings. 
+
+<img width="1180" alt="Bildschirmfoto 2022-06-05 um 08 54 18" src="https://user-images.githubusercontent.com/14262622/172039308-11dc868d-3a28-4909-828e-e610c63f8140.png">
+
 
 ## Additional settings
 
