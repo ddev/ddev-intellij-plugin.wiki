@@ -1,0 +1,1 @@
+## Not maintained. For up-to-date documentation, see https://docs.ddev.com/en/stable/users/install/phpstorm/
